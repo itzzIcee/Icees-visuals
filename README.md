@@ -2,7 +2,7 @@
 
 ## Bloody Blox
 
-A static physics sandbox in the browser: a dark warehouse room, pale ragdolls, props, and weapons. No build step. Open `index.html`, or serve this folder with any static server.
+A static physics sandbox in the browser: a dark warehouse room, pale ragdolls, props, and weapons. No build step. The whole game is the single file `index.html`. Open that file in a browser. Style and script are inside it, so a downloaded copy works on its own.
 
 The interface is English. Use the **EN / DE** switch to play in German. The choice is remembered for the browser session.
 
