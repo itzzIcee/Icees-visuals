@@ -1,0 +1,35 @@
+{
+  "name": "Feed & Evolve",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "src/shared"
+      }
+    },
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "$properties": {
+        "CameraMaxZoomDistance": 100,
+        "CameraMinZoomDistance": 6,
+        "CharacterWalkSpeed": 22
+      },
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    },
+    "Lighting": {
+      "$properties": {
+        "Brightness": 2.2,
+        "ClockTime": 14,
+        "GlobalShadows": true
+      }
+    }
+  }
+}
